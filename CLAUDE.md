@@ -46,6 +46,7 @@ Skill content changes take effect immediately for local path installs. Remote us
 | `medium-article-drafter` | Full article workflow (outline → draft → SEO titles) for Javarevisited and AI publications |
 | `article-validator` | Fact-checks technical articles against official docs using web search |
 | `topic-scout` | Surveys existing articles on a topic and finds gaps before writing |
+| `socratic-tutor` | Ongoing Socratic tutoring sessions that take a topic to mastery |
 | `second-brain-ingest` | Ingests Obsidian vault files (`raw-sources/`, `my-notes/`) into `wiki/` knowledge base |
 | `daily-tasks` | Suggests top 3 priority tasks to work on today |
 | `list-of-pending-articles` | Lists pending articles from the cowork project |
